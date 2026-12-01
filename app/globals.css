@@ -1,1 +1,199 @@
-*{box-sizing:border-box;margin:0;padding:0}body{font-family:system-ui,sans-serif;background:#0f1117;color:#f1f5f9}.container{max-width:1040px;margin:0 auto;padding:2.5rem 1.5rem}.hero{margin-bottom:2.5rem}.hero-title{font-size:2.25rem;margin-bottom:.4rem}.hero-sub{color:#94a3b8}.section-head{display:flex;justify-content:space-between;margin-bottom:1rem}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.1rem}.card{display:flex;flex-direction:column;background:#181b23;border:1px solid #262b36;border-radius:12px;overflow:hidden;text-decoration:none;color:inherit}.card-art{height:130px;display:grid;place-items:center}.card-emoji{font-size:3rem}.card-body{padding:1rem;display:flex;flex-direction:column;gap:.35rem}.card-category{font-size:.75rem;text-transform:uppercase;color:#94a3b8}.card-price{margin-top:.4rem;font-weight:700}.back-link{display:inline-block;margin-bottom:1.5rem;color:#94a3b8;text-decoration:none}.detail{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2rem;background:#181b23;border:1px solid #262b36;border-radius:16px;overflow:hidden}.detail-art{min-height:260px;display:grid;place-items:center}.detail-emoji{font-size:5rem}.detail-body{padding:2rem;display:flex;flex-direction:column;gap:.75rem}.notfound{text-align:center;padding:4rem 1rem}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #0f1117;
+  color: #f1f5f9;
+}
+
+.container {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem;
+}
+
+.hero {
+  margin-bottom: 2.5rem;
+}
+
+.hero-title {
+  font-size: 2.25rem;
+  margin-bottom: 0.4rem;
+}
+
+.hero-sub {
+  color: #94a3b8;
+}
+
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.section-count {
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 1.1rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background: #181b23;
+  border: 1px solid #262b36;
+  border-radius: 12px;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+}
+
+.card-art {
+  height: 150px;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+}
+
+.card-img,
+.detail-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.card-body {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.card-category {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: #94a3b8;
+}
+
+.card-name {
+  font-size: 1.1rem;
+}
+
+.card-tagline {
+  font-size: 0.875rem;
+  color: #94a3b8;
+}
+
+.card-price {
+  margin-top: 0.4rem;
+  font-weight: 700;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  color: #94a3b8;
+  text-decoration: none;
+}
+
+.detail {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  background: #181b23;
+  border: 1px solid #262b36;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.detail-art {
+  min-height: 260px;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+}
+
+.detail-body {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.detail-specs {
+  padding-left: 1.25rem;
+  color: #cbd5e1;
+  line-height: 1.7;
+}
+
+.reviews {
+  margin-top: 2rem;
+  background: #181b23;
+  border: 1px solid #262b36;
+  border-radius: 16px;
+  padding: 1.75rem;
+}
+
+.reviews-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.reviews-summary,
+.reviews-loading {
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
+
+.reviews-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.review-item {
+  padding: 1rem;
+  background: #0f1117;
+  border: 1px solid #262b36;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.review-top {
+  display: flex;
+  justify-content: space-between;
+}
+
+.review-stars {
+  color: #f59e0b;
+}
+
+.review-body {
+  color: #cbd5e1;
+  font-size: 0.925rem;
+}
+
+.review-author {
+  color: #94a3b8;
+  font-size: 0.8rem;
+}
+
+.notfound {
+  text-align: center;
+  padding: 4rem 1rem;
+}
