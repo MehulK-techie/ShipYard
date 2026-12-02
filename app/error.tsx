@@ -1,0 +1,1 @@
+"use client"; export default function Error({ reset }: { reset: () => void }) { return (<div className="status"><p>Something went wrong loading this page.</p><button onClick={() => reset()} className="retry-btn">Try again</button></div>); }
